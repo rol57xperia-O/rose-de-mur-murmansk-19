@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Rose de Mur | Цветы в Мурманске</title><link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#721934;background:#fbe4e7;font:17px/1.45 "Segoe UI",Arial,sans-serif;--a:#941833;--t:#db879a;--bg:#fbe4e7;--ink:#721934;--on:#fff5ec}
+a{color:inherit;text-underline-offset:.24em}button,input,textarea{font:inherit;color:inherit}button{cursor:pointer}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.s-hero{position:relative;isolation:isolate;overflow:hidden;min-height:100svh;display:grid;grid-template-rows:auto 1fr auto;padding:0 6vw}
+header,footer,.bottom{display:flex;align-items:center;justify-content:space-between;gap:14px}
+header{padding:2.6vh 0;font-size:16px}header strong{font:600 clamp(28px,3vw,54px)/1 Georgia;letter-spacing:-.05em}header a{text-decoration:none}header a:hover{text-decoration:underline}
+.copy{align-self:center;max-width:48%;padding:24px 0 34px}
+h1,h2{font:normal min(8.35vw,15vh)/.94 Georgia;letter-spacing:-.058em;margin:0;text-wrap:balance}
+p{margin:1.35em 0;max-width:41ch}.copy p{font-size:clamp(17px,1.42vw,24px)}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:18px;border:0;text-decoration:none;background:var(--a);color:var(--on);border-radius:100px;padding:.9em 1.65em;font-weight:600;min-height:48px;transition:transform .2s}
+.cta:hover{transform:translateY(-3px)}.cta svg{width:20px;height:20px}
+.bottom{font-size:14px;padding:14px 0 20px}.bottom span{font-size:12px}
+.art{position:absolute;bottom:0;right:0;width:51vw;height:91%;z-index:-1;background:url(assets/0.webp) center bottom / contain no-repeat}
+.art.second{display:none}
+.v1 .art{left:5%;width:43vw;height:85%;background-color:var(--t);border-radius:48% 48% 0 0}
+.v1 .copy{margin-left:55%}.v1 h1{font-size:min(7vw,12vh)}
+.v1 .bottom{flex-direction:row-reverse}
+.v2 .art{right:-12%;width:46vw;transform:rotate(-13deg);bottom:-7%}.v2 .second{display:block;left:-13%;transform:scaleX(-1) rotate(-17deg);bottom:-1%}
+.v2 .copy{text-align:center;margin:auto}.v2 h1{font-style:italic}.v2 .copy p{max-width:32ch;margin-inline:auto}
+.v3 h1,.v3 header strong,.v3 h2{font-family:Arial,sans-serif;font-weight:900;letter-spacing:-.075em}.v3 .cta{border-radius:4px}
+.order{background:#fffcf4;color:#202b27;padding:8vw 6vw;display:grid;grid-template-columns:1fr 1fr;gap:7vw}
+h2{font-size:clamp(36px,4.4vw,85px);line-height:1.02}
+.choices{margin:32px 0 24px}.choices button{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid #2224;padding:15px 0;position:relative;padding-left:34px}
+.choices button:before{content:'';position:absolute;left:1px;top:24px;width:15px;height:15px;border-radius:50%;border:1px solid}
+.choices [aria-pressed=true]:before{background:var(--a);box-shadow:0 0 0 3px #fffcf4 inset}
+.choices strong{font-size:21px;display:block}.choices small{font-size:16px}
+.note{background:var(--bg);color:var(--ink);padding:clamp(22px,3.8vw,78px);align-self:start;border-radius:0}
+.note h3{margin:0 0 24px;font:normal clamp(27px,2.4vw,42px)/1.1 Georgia}
+label{display:block;font-size:16px}input,textarea{display:block;width:100%;background:#fffcf4;color:#202b27;padding:11px 14px;border:0;border-radius:3px;margin:6px 0 16px;font-size:16px}textarea{resize:vertical;min-height:165px}
+.note small{display:block;margin-top:12px}footer{padding:4vw 6vw;flex-wrap:wrap}footer b{font:normal clamp(24px,3vw,50px) Georgia}footer a{padding:10px 0}
+@media(min-width:761px) and (max-height:620px){.copy{padding:10px 0}.copy p{margin:16px 0}header{padding:15px 0}.bottom{padding:11px 0}.art{height:88%}}
+@media(max-width:760px){
+.s-hero{padding:0 5.5vw;display:flex;flex-direction:column;min-height:100svh}
+header{padding:17px 0 10px;font-size:14px}header strong{font-size:clamp(21px,6.6vw,32px)}
+header a{font-size:0}header a:after{content:"На карте ↗";font-size:14px}
+.s-hero .copy{max-width:none;margin:0;width:100%;padding:16px 0 8px;align-self:start}
+.s-hero h1{font-size:clamp(44px,min(14.5vw,7.8svh),85px)}.v1 .copy h1{font-size:min(12vw,6.1svh)}
+.copy p{font-size:16px;line-height:1.4;margin:16px 0;max-width:36ch}
+.cta{padding:13px 22px;font-size:16px}
+.s-hero .art{position:relative;left:auto;right:auto;transform:none;width:100%;height:auto;flex:1 0 215px;margin:auto;background-size:contain;background-position:50% 8%}
+.v1 .art{margin-top:8px;width:95%;background-size:cover}
+.v2 .second{display:none}.v2 .art,.v0 .art,.v3 .art{background-size:cover}
+.s-hero .bottom{flex-direction:row;align-items:center;padding:11px 0;gap:10px;font-size:13px}
+.bottom span{font-size:11px;text-align:right;line-height:1.2;max-width:110px}
+.order{display:block;padding:44px 5.5vw}.note{border-radius:10px;margin-top:24px;padding:22px 16px}
+footer{padding:30px 6vw;flex-direction:column;align-items:start;gap:4px}.choices small{font-size:15px}
+}
+@media(max-width:360px){.copy p{font-size:15px;margin:12px 0}.s-hero .copy{padding-top:8px}.s-hero .art{flex-basis:160px}.note .cta{padding-inline:13px}}
+@media(prefers-reduced-motion:reduce){.cta{transition:none}}
+.s-hero .art.second{display:none!important}.s-hero .art:not(.second){background:url(assets/0.webp) center center/cover no-repeat;transform:none;border-radius:20px;opacity:1;mask:none;clip-path:none}.s-hero .art:after,.s-hero .art:before{display:none}.bottom a{white-space:nowrap}.bottom span{text-align:right}.catalog{background:#fffcf6;color:#242b24;padding:5vw 6vw}.catalog h2,.delivery h2{color:inherit;font:normal clamp(32px,4vw,70px)/1.08 Georgia;margin:0 0 18px;letter-spacing:-.04em}.gallery{display:flex;gap:14px;margin:28px 0}.gallery a{flex:1;min-width:0}.gallery img{width:100%;height:clamp(170px,29vw,480px);object-fit:cover;border-radius:12px}.catalog p,.delivery p{max-width:760px}.list{display:grid;grid-template-columns:1fr 1fr;gap:0 5vw;margin:22px 0}.product{display:flex;align-items:start;gap:14px;justify-content:space-between;border-top:1px solid #c9c8b9;padding:16px 0}.product b{white-space:nowrap}.product small{display:block;color:#546155;margin-top:5px}.delivery{padding:5vw 6vw;background:var(--bg);color:var(--ink)}.delivery a{display:inline-block;padding:13px 20px;background:var(--a);color:var(--on);border-radius:26px;text-decoration:none}.s-hero .bottom a{color:inherit}
+@media(min-width:761px){body .s-hero .art:not(.second){position:absolute;inset:15% 6% 15% auto;width:41%;height:70%;margin:0}.s-hero .copy{margin:0;text-align:left;max-width:50%;align-self:center}.s-hero h1{font-size:min(6vw,11vh);line-height:1}.s-hero .copy p{font-size:clamp(16px,1.4vw,22px)}}
+@media(max-width:760px){.list{grid-template-columns:1fr}.catalog,.delivery{padding:36px 6vw}.gallery{gap:6px}.gallery img{height:36vw}.s-hero .art:not(.second){min-height:110px;margin:8px 0;flex:1 1 165px;width:100%;position:relative;inset:auto}.s-hero .copy{margin:0;padding:10px 0}.s-hero h1{font-size:min(10vw,6vh)}.s-hero .copy p{font-size:15px;margin:10px 0}.bottom{font-size:12px}.product{font-size:15px}}.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:0 32px;margin:20px 0 34px}.sku{display:flex;align-items:center;gap:15px;padding:22px 0;border-top:1px solid #242b2433}.sku img{width:clamp(88px,10vw,138px);aspect-ratio:4/5;object-fit:cover;border-radius:8px;display:block}.sku h3{font:normal 23px/1.1 Georgia;margin:5px 0}.sku .desc{font:15px/1.35 Arial;color:#50564e;margin:7px 0 12px}.sku b{font:600 19px Arial}.sku .pick,.budget{display:inline-block;color:white;background:#243f36;border-radius:24px;font:15px Arial;padding:12px 16px;text-decoration:none}.sku .pick{display:block;width:fit-content;margin-top:10px}.sku .ref{font:13px Arial;color:#62665f}.pick:hover,.budget:hover{background:#436957}@media(max-width:380px){.sku h3{font-size:20px}.sku{gap:10px}.sku .pick{padding:12px}}</style></head>
+<body class="v2">
+<main><section class="s-hero">
+<header><strong>Rose de Mur</strong><a href="https://yandex.ru/maps/org/56999635880/">Мурманск, ул. Карла Либкнехта, 23 ↗</a></header>
+<div class="copy"><h1>Букет<br>в подарок</h1><p>Выберите оттенки и добавьте несколько слов для открытки. Состав и доставку по Мурманску уточните в салоне.</p>
+<a class="cta" href="#order">Выбрать оттенки<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 2V21M4 13L12 21L20 13"/></svg></a></div>
+<div class="art"></div><div class="art second"></div>
+<div class="bottom"><a href="tel:+78152600130">+7 (8152) 60-01-30</a><span><a href="#catalog">Прайс</a> · <a href="#delivery">Доставка</a></span></div></section>
+<section class="catalog" id="catalog"><h2>Букеты и цены</h2><p>Обновлено 4 ноября. Уточните наличие и время доставки перед заказом.</p><div class="gallery"><a target="_blank" href="assets/1.webp"><img src="assets/1.webp" alt="Rose de Mur · фото из галереи магазина"></a><a target="_blank" href="assets/2.webp"><img src="assets/2.webp" alt="Rose de Mur · фото из галереи магазина"></a><a target="_blank" href="assets/3.webp"><img src="assets/3.webp" alt="Rose de Mur · фото из галереи магазина"></a></div><div class="grid3"><article class="sku"><div><div class="ref"></div><h3>Голландские розы 70см</h3><div class="desc">Минимум 7 роз за 1 400 ₽. От 7 шт. В описании указаны эквадорские розы 60-70 см. Открытка бесплатно.</div><b>200 ₽ за розу</b><a class="pick" href="#order" data-item="Голландские розы 70см (200 ₽ за розу)">Уточнить состав</a></div></article><article class="sku"><div><div class="ref"></div><h3>Красные голландские розы</h3><div class="desc">Минимум 7 роз за 1 400 ₽. Красные розы 60-70 см, от 7 шт. Открытка в подарок. Доставка по Мурманску за 30-50 минут.</div><b>200 ₽ за розу</b><a class="pick" href="#order" data-item="Красные голландские розы (200 ₽ за розу)">Уточнить состав</a></div></article><article class="sku"><div><div class="ref"></div><h3>Школьный букет</h3><div class="desc">На 1 сентября. В наличии и на заказ по данным карточки.</div><b>1 500 ₽</b><a class="pick" href="#order" data-item="Школьный букет (1 500 ₽)">Уточнить состав</a></div></article><article class="sku"><div><div class="ref"></div><h3>Сборная сумочка</h3><div class="desc">Осенние цветы малиновых оттенков.</div><b>1 950 ₽</b><a class="pick" href="#order" data-item="Сборная сумочка (1 950 ₽)">Уточнить состав</a></div></article><article class="sku"><div><div class="ref"></div><h3>Осенний стойкий</h3><div class="desc">Упаковка и доставка включены.</div><b>4 500 ₽</b><a class="pick" href="#order" data-item="Осенний стойкий (4 500 ₽)">Уточнить состав</a></div></article><article class="sku"><div><div class="ref"></div><h3>Букет на выписку или день рождения</h3><div class="desc">Гортензия, кустовые и пионовидные розы в нежных оттенках.</div><b>5 000 ₽</b><a class="pick" href="#order" data-item="Букет на выписку или день рождения (5 000 ₽)">Уточнить состав</a></div></article><article class="sku"><div><div class="ref"></div><h3>Большой букет с гортензиями и хризантемами</h3><div class="desc">В составе также эвкалипт. Открытка в комплекте.</div><b>5 500 ₽</b><a class="pick" href="#order" data-item="Большой букет с гортензиями и хризантемами (5 500 ₽)">Уточнить состав</a></div></article><article class="sku"><div><div class="ref"></div><h3>Букет с пионовидными розами и эустомой</h3><div class="desc">Нежные оттенки. Открытка и доставка по Мурманску бесплатно, 20-50 минут.</div><b>5 900 ₽</b><a class="pick" href="#order" data-item="Букет с пионовидными розами и эустомой (5 900 ₽)">Уточнить состав</a></div></article><article class="sku"><div><div class="ref"></div><h3>Сборный букет</h3><div class="desc">Под ваш бюджет. Состав согласуйте с флористом.</div><b>6 000 ₽</b><a class="pick" href="#order" data-item="Сборный букет (6 000 ₽)">Уточнить состав</a></div></article><article class="sku"><div><div class="ref"></div><h3>Пионовидные розы и гортензия</h3><div class="desc">Открытка в подарок. По Мурманску за 30-50 минут.</div><b>7 000 ₽</b><a class="pick" href="#order" data-item="Пионовидные розы и гортензия (7 000 ₽)">Уточнить состав</a></div></article><article class="sku"><div><div class="ref"></div><h3>Букет из хризантемы и эвкалипта</h3><div class="desc">Большой букет. Бесплатная доставка по Мурманску за 20-50 минут.</div><b>10 000 ₽</b><a class="pick" href="#order" data-item="Букет из хризантемы и эвкалипта (10 000 ₽)">Уточнить состав</a></div></article><article class="sku"><div><div class="ref"></div><h3>Корзина цветов</h3><div class="desc">Большая корзина. Оформление и доставка включены.</div><b>12 000 ₽</b><a class="pick" href="#order" data-item="Корзина цветов (12 000 ₽)">Уточнить состав</a></div></article></div><a href="https://yandex.ru/maps/org/56999635880/prices/">Карточка магазина на Яндекс Картах ↗</a></section><section id="delivery" class="delivery"><h2>Доставка</h2><p>Сроки и стоимость зависят от букета. Для двух букетов указана бесплатная доставка по Мурманску за 20-50 минут. У корзины цветов и композиции «Осенний стойкий» доставка входит в цену. Для остальных заказов уточните условия у флориста.</p><a href="tel:+78152600130">Позвонить · +7 (8152) 60-01-30</a></section><section class="order" id="order">
+<div><h2>В каких тонах собрать букет?</h2><p>Продиктуйте флористу короткое поздравление и уточните, есть ли подходящая открытка.</p><div class="choices"><button type="button" aria-pressed="true"><strong>Пудровые</strong><small>Розовый, сливочный, немного сиреневого</small></button><button type="button" aria-pressed="false"><strong>Насыщенные</strong><small>Бордо и глубокий красный</small></button><button type="button" aria-pressed="false"><strong>Светлые</strong><small>Белый и нежная зелень</small></button></div>
+<p>До оплаты согласуйте итоговую сумму, время и адрес. Если хотите увидеть букет заранее, попросите фото.</p><a href="https://yandex.ru/maps/org/56999635880/gallery/">Фотографии на Яндекс Картах ↗</a></div>
+<div class="note"><h3>Заметка для флориста</h3>
+<label>Когда нужен подарок<input maxlength="60" placeholder="Например, в субботу к обеду"></label>
+<label>Текст для открытки<input maxlength="170" placeholder="С днём рождения, мама!"></label>
+<label>Ваши пожелания<textarea readonly></textarea></label>
+<button type="button" class="cta" id="save">Скопировать текст</button>
+<small role="status">Заметка остаётся на устройстве. Заказ обсудите по телефону.</small></div>
+</section></main>
+<footer><div><b>Rose de Mur</b><br>Мурманск, ул. Карла Либкнехта, 23</div><a href="https://yandex.ru/maps/org/56999635880/">Открыть на карте ↗</a><a href="tel:+78152600130">Позвонить +7 (8152) 60-01-30</a></footer>
+<script>
+const opts=[...document.querySelectorAll('.choices button')], [date,note]=document.querySelectorAll('input'), field=document.querySelector('textarea'), statusText=document.querySelector('[role=status]'), initial=statusText.textContent
+let chosenSku="";document.querySelectorAll("[data-item]").forEach(a=>a.onclick=()=>{chosenSku=a.dataset.item;render()});function render(){
+let chosen=opts.find(b=>b.getAttribute('aria-pressed')==='true')
+field.value=['Здравствуйте! Хочу заказать букет.',chosenSku||chosen.firstChild.textContent+' - '+chosen.lastChild.textContent.toLowerCase()+'.',date.value.trim()&&'Когда - '+date.value.trim(),note.value.trim()&&'На открытке - '+note.value.trim(),'Какие цветы и сколько стеблей войдут в букет? Подскажите итоговую цену с упаковкой и пришлите фото, пожалуйста.'].filter(Boolean).join('\n')
+statusText.textContent=initial
+}
+opts.forEach(b=>b.onclick=()=>{opts.forEach(o=>o.setAttribute('aria-pressed',o===b));chosenSku="";render()})
+date.oninput=note.oninput=render;render()
+document.querySelector('#save').onclick=async()=>{try{await navigator.clipboard.writeText(field.value);statusText.textContent='Текст скопирован. Ничего не отправлено.'}catch{field.focus();field.select();statusText.textContent='Текст выделен. Выберите «Копировать» на устройстве.'}}
+</script></body></html>
